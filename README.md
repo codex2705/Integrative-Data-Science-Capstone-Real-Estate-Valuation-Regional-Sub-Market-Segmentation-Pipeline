@@ -1,0 +1,2 @@
+# Integrative-Data-Science-Capstone-Real-Estate-Valuation-Regional-Sub-Market-Segmentation-Pipeline
+Comprehensive report for the Week 6 Integrative Capstone Project. Details an end-to-end Python data science pipeline combining supervised modeling (Linear Regression, Random Forest, Gradient Boosting) and unsupervised K-Means spatial clustering. Features code snippets, evaluation metrics ($R^2$, RMSE, Silhouette), and insights.
